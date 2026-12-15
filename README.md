@@ -21,4 +21,4 @@ Profissional com experiência em atendimento ao cliente presencial, telefônico 
 
 🏠 Disponibilidade para trabalho home office, com computador próprio e internet de 500 Mbps.
 
-📫 Contato: ully.gos6@outlook.com | linkedin.com/ullysantos
+📫 Contato: ully.gos6@outlook.com | linkedin.com/ullysantos | (92) 99166-0559
